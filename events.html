@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events &amp; Book Club | Book Haven</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Book <span>Haven</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Books</a></li>
+        <li><a href="events.html" class="active">Events &amp; Book Club</a></li>
+        <li><a href="about.html">About &amp; Contact</a></li>
+      </ul>
+      <a href="about.html" class="btn btn-primary">Visit Us</a>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="eyebrow">What's On</div>
+      <h1>Events &amp; Book Club</h1>
+      <p>Author readings, writing workshops, community book clubs, and story hours for little ones. Book Haven is more than a store — it's where readers gather.</p>
+    </div>
+  </section>
+
+  <!-- Filter Controls -->
+  <div class="controls">
+    <div class="filter-row">
+      <button class="filter-btn active" data-type="All" onclick="filterEvents(this)">All</button>
+      <button class="filter-btn" data-type="Author Reading" onclick="filterEvents(this)">Author Reading</button>
+      <button class="filter-btn" data-type="Book Club" onclick="filterEvents(this)">Book Club</button>
+      <button class="filter-btn" data-type="Workshop" onclick="filterEvents(this)">Workshop</button>
+      <button class="filter-btn" data-type="Children's Event" onclick="filterEvents(this)">Children's Event</button>
+      <button class="filter-btn" data-type="Panel Discussion" onclick="filterEvents(this)">Panel Discussion</button>
+    </div>
+  </div>
+
+  <!-- Upcoming Events -->
+  <section class="events-section">
+    <div class="events-inner">
+      <h2 class="events-heading">Upcoming Events</h2>
+      <div class="events-grid" id="eventsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Book Clubs -->
+  <section class="clubs-section">
+    <div class="clubs-inner">
+      <h2 class="section-title">Our Book Clubs</h2>
+      <p class="section-sub">Join an ongoing book club — all are open to new members, no commitment required. Just bring a love of reading.</p>
+      <div class="clubs-grid">
+        <div class="club-card">
+          <div class="club-icon">📖</div>
+          <div class="club-name">General Fiction Club</div>
+          <div class="club-meets">3rd Saturday monthly</div>
+          <div class="club-reading">Currently reading: Orbital — Samantha Harvey</div>
+        </div>
+        <div class="club-card">
+          <div class="club-icon">🚀</div>
+          <div class="club-name">Sci-Fi &amp; Fantasy Circle</div>
+          <div class="club-meets">Every other Sunday</div>
+          <div class="club-reading">Currently reading: A Memory Called Empire</div>
+        </div>
+        <div class="club-card">
+          <div class="club-icon">☕</div>
+          <div class="club-name">Non-Fiction Breakfast Club</div>
+          <div class="club-meets">1st Wednesday, 8am</div>
+          <div class="club-reading">Currently reading: Poverty, by America</div>
+        </div>
+        <div class="club-card">
+          <div class="club-icon">✨</div>
+          <div class="club-name">Young Adult Reads</div>
+          <div class="club-meets">Last Friday monthly</div>
+          <div class="club-reading">Currently reading: The Atlas Six</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h2>Never miss an event</h2>
+    <p>Subscribe to our monthly newsletter and be the first to hear about author readings, new arrivals, and book club picks.</p>
+    <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+      <input type="email" placeholder="your@email.com" required />
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Book <span>Haven</span></a>
+          <p>Portland's beloved independent bookstore since 2004. Open daily at 1204 NW Lovejoy Street.</p>
+          <div class="footer-subscribe-label">Stay in the loop</div>
+          <div class="footer-subscribe">
+            <input type="email" placeholder="your@email.com" />
+            <button onclick="subscribeAlert()">Subscribe</button>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Book Gallery</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="events.html">Book Clubs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>1204 NW Lovejoy St</li>
+            <li>Portland, OR 97209</li>
+            <li>(503) 555-0147</li>
+            <li><a href="mailto:hello@bookhaven.com">hello@bookhaven.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Book Haven. All rights reserved.</span>
+        <div><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

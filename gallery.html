@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Gallery | Book Haven</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=DM+Sans:wght@400;500;700&display=swap">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Book <span>Haven</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html" class="active">Books</a></li>
+      <li><a href="events.html">Events & Book Club</a></li>
+      <li><a href="about.html">About & Contact</a></li>
+    </ul>
+
+    <!-- ✅ VIEW CART BUTTON -->
+    <button class="btn btn-primary" onclick="openCart()">View Cart</button>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<div class="page-header">
+  <div class="page-header-inner">
+    <div class="eyebrow">Our Collection</div>
+    <h1 class="page-title">Book Gallery</h1>
+    <p class="page-desc">
+      Explore our curated selection of books.
+    </p>
+  </div>
+</div>
+
+<!-- SEARCH + FILTER -->
+<div class="controls">
+  <div class="search-wrap">
+    <input type="search" id="searchInput" placeholder="Search books..." />
+  </div>
+
+  <div class="filter-row">
+    <button class="filter-btn active" data-genre="All">All</button>
+    <button class="filter-btn" data-genre="Fiction">Fiction</button>
+    <button class="filter-btn" data-genre="Fantasy">Fantasy</button>
+    <button class="filter-btn" data-genre="Sci-Fi">Sci-Fi</button>
+    <button class="filter-btn" data-genre="Self-Help">Self-Help</button>
+  </div>
+</div>
+
+<div class="results-count">
+  <span id="resultsCount">Showing books</span>
+</div>
+
+<!-- BOOK GRID -->
+<section class="gallery-section">
+  <div class="gallery-inner">
+    <div class="book-grid-gallery" id="bookGrid"></div>
+  </div>
+</section>
+
+<!-- BOOK MODAL -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <button class="modal-close-btn" onclick="this.closest('#modal').classList.remove('open')">
+      ✕
+    </button>
+
+    <div class="modal-header">
+      <div class="modal-cover" id="modalCover"></div>
+      <div>
+        <div class="modal-title" id="modalTitle"></div>
+        <div class="modal-author" id="modalAuthor"></div>
+      </div>
+    </div>
+
+    <p id="modalDesc"></p>
+
+    <div class="modal-footer">
+      <span id="modalPrice"></span>
+    </div>
+  </div>
+</div>
+
+<!-- 🛒 CART MODAL (NEW) -->
+<div id="cartModal" class="modal-overlay">
+  <div class="modal">
+    <h2>Your Cart</h2>
+
+    <div id="cartItems"></div>
+
+    <br>
+
+    <button class="btn btn-outline" onclick="clearCart()">Clear Cart</button>
+    <button class="btn btn-success" onclick="processOrder()">Process Order</button>
+
+    <br><br>
+
+    <button onclick="this.closest('#cartModal').classList.remove('open')">
+      Close
+    </button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Book <span>Haven</span></a>
+        <p>Your favorite bookstore experience.</p>
+
+        <div class="footer-subscribe">
+          <input type="email" placeholder="your@email.com" />
+          <button>Subscribe</button>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Books</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>Nairobi, Kenya</li>
+          <li>+254 700 000000</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Book Haven</span>
+    </div>
+  </div>
+</footer>
+
+<!-- JS -->
+<script src="./script.js"></script>
+
+</body>
+</html>

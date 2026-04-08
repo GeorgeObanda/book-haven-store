@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Book Haven</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Book <span>Haven</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="gallery.html">Books</a></li>
+        <li><a href="events.html">Events &amp; Book Club</a></li>
+        <li><a href="about.html">About &amp; Contact</a></li>
+      </ul>
+      <a href="about.html" class="btn btn-primary">Visit Us</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-eyebrow">Est. 2004 — Portland, Oregon</div>
+        <h1>Your next great <em>adventure</em> starts here.</h1>
+        <p>Book Haven is a cozy independent bookstore in the heart of Portland. We curate books that spark curiosity, stir emotion, and stay with you long after the last page.</p>
+        <div class="hero-cta">
+          <a href="gallery.html" class="btn btn-primary">Browse Books &rarr;</a>
+          <a href="events.html" class="btn btn-outline">Upcoming Events</a>
+        </div>
+      </div>
+      <div class="book-grid">
+        <div class="book-card c1">
+          <div class="book-info">
+            <div class="book-genre">Fiction</div>
+            <div class="book-title">The Midnight Library</div>
+            <div class="book-author">Matt Haig</div>
+          </div>
+        </div>
+        <div class="book-card c2">
+          <div class="book-info">
+            <div class="book-genre">Self-Help</div>
+            <div class="book-title">Atomic Habits</div>
+            <div class="book-author">James Clear</div>
+          </div>
+        </div>
+        <div class="book-card c3">
+          <div class="book-info">
+            <div class="book-genre">Fantasy</div>
+            <div class="book-title">Piranesi</div>
+            <div class="book-author">Susanna Clarke</div>
+          </div>
+        </div>
+        <div class="book-card c4">
+          <div class="book-info">
+            <div class="book-genre">Sci-Fi</div>
+            <div class="book-title">Project Hail Mary</div>
+            <div class="book-author">Andy Weir</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Browse by Category -->
+  <section class="section" style="border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="section-inner">
+      <h2 class="section-title" style="font-family: var(--font-serif); font-size: 2rem; text-align: center; margin-bottom: 48px;">Browse by Category</h2>
+      <div class="cat-grid">
+        <a href="gallery.html" class="cat-card">
+          <div class="cat-icon">📖</div>
+          <div class="cat-name">Fiction</div>
+          <div class="cat-count">214 titles</div>
+        </a>
+        <a href="gallery.html" class="cat-card">
+          <div class="cat-icon">☕</div>
+          <div class="cat-name">Non-Fiction</div>
+          <div class="cat-count">189 titles</div>
+        </a>
+        <a href="gallery.html" class="cat-card">
+          <div class="cat-icon">⭐</div>
+          <div class="cat-name">Children's</div>
+          <div class="cat-count">97 titles</div>
+        </a>
+        <a href="gallery.html" class="cat-card">
+          <div class="cat-icon">📍</div>
+          <div class="cat-name">Local Authors</div>
+          <div class="cat-count">43 titles</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Staff Picks -->
+  <section class="section picks-bg">
+    <div class="section-inner">
+      <div class="picks-header">
+        <div>
+          <div class="section-eyebrow">This Month</div>
+          <h2 style="font-family: var(--font-serif); font-size: 2.2rem;">Staff Picks</h2>
+        </div>
+        <a href="gallery.html" class="btn btn-outline">View all books &rarr;</a>
+      </div>
+      <div class="picks-grid">
+        <div class="pick-card">
+          <div class="pick-cover c1"></div>
+          <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          <div class="pick-title">The Midnight Library</div>
+          <div class="pick-author">Matt Haig</div>
+          <div class="pick-footer"><span class="pick-price">$14.99</span><button class="btn btn-outline" style="font-size:0.8rem;padding:6px 14px;" onclick="addToCart()">Add to cart</button></div>
+        </div>
+        <div class="pick-card">
+          <div class="pick-cover c2"></div>
+          <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          <div class="pick-title">Atomic Habits</div>
+          <div class="pick-author">James Clear</div>
+          <div class="pick-footer"><span class="pick-price">$16.99</span><button class="btn btn-outline" style="font-size:0.8rem;padding:6px 14px;" onclick="addToCart()">Add to cart</button></div>
+        </div>
+        <div class="pick-card">
+          <div class="pick-cover c3"></div>
+          <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          <div class="pick-title">Piranesi</div>
+          <div class="pick-author">Susanna Clarke</div>
+          <div class="pick-footer"><span class="pick-price">$13.99</span><button class="btn btn-outline" style="font-size:0.8rem;padding:6px 14px;" onclick="addToCart()">Add to cart</button></div>
+        </div>
+        <div class="pick-card">
+          <div class="pick-cover c4"></div>
+          <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          <div class="pick-title">Project Hail Mary</div>
+          <div class="pick-author">Andy Weir</div>
+          <div class="pick-footer"><span class="pick-price">$15.99</span><button class="btn btn-outline" style="font-size:0.8rem;padding:6px 14px;" onclick="addToCart()">Add to cart</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit Banner -->
+  <div class="visit-banner">
+    <h2>Come find your next book</h2>
+    <p>1204 NW Lovejoy St, Portland, OR &mdash; Open daily 9am to 9pm</p>
+    <a href="about.html" class="btn-secondary">📍 Get Directions</a>
+    <a href="events.html" class="btn-ghost">Book Club Events</a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Book <span>Haven</span></a>
+          <p>Portland's beloved independent bookstore since 2004. Open daily at 1204 NW Lovejoy Street.</p>
+          <div class="footer-subscribe-label">Stay in the loop</div>
+          <div class="footer-subscribe">
+            <input type="email" placeholder="your@email.com" />
+            <button onclick="subscribeAlert()">Subscribe</button>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Book Gallery</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="events.html">Book Clubs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>1204 NW Lovejoy St</li>
+            <li>Portland, OR 97209</li>
+            <li>(503) 555-0147</li>
+            <li><a href="mailto:hello@bookhaven.com">hello@bookhaven.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Book Haven. All rights reserved.</span>
+        <div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
